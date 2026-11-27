@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 本地运行产物（演示 CSV 与 SQLite 不入库，需要时用 demo 命令重新生成）
+demo_output/
+*.db
+*.db-wal
+*.db-shm
+
+# 临时与编辑器文件
+.tmp/
+*.swp
+.DS_Store
